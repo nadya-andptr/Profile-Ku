@@ -39,7 +39,7 @@ function flowerSVG() {
 
 function fillContent() {
   document.getElementById("navName").textContent = SITE_NAME;
-  document.getElementById("footName").textContent = `${SITE_NAME} — dibuat dengan HTML, CSS, & JavaScript ❄`;
+  document.getElementById("footName").textContent = "© Nadya's Profile 2026";
 
   // Hero
   document.getElementById("avatarBox").innerHTML = ME.avatar
